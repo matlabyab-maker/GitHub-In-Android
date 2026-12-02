@@ -1,0 +1,24 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.githubinandroid.app'
+
+    sourceSets {
+        main {
+            java.srcDirs = ['src']
+            manifest.srcFile 'src/AndroidManifest.xml'
+        }
+    }
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.githubinandroid.app'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+}
